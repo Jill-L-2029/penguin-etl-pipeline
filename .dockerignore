@@ -1,9 +1,5 @@
 .git
-output/
-expected_output/
-assets/
-__pycache__/
-*.pyc
-.pytest_cache/
+.github
 .env
-.github/
+output/
+assets/
