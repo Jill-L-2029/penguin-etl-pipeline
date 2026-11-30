@@ -68,4 +68,3 @@ The summary is saved to the `penguin_summary` collection. Evidence of a run: [as
 
 - Data: Palmer Penguins by Allison Horst, Alison Hill and Kristen Gorman (CC0). https://allisonhorst.github.io/palmerpenguins/
 - Code: Jill Li, using pandas, pymongo and pytest.
-- License: MIT (see `LICENSE`).
